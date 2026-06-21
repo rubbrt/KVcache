@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+work/rendered_pdf*/
+outputs/__pycache__/
+outputs/kv_cache_hit_rate.png

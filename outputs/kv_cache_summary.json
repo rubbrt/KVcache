@@ -1,0 +1,68 @@
+{
+  "capacity_tokens": 96,
+  "train_sequences": 10,
+  "test_sequences": 20,
+  "linear_weights": [
+    8.69407352772025,
+    -14.532204340788155,
+    4.406853467831953,
+    -16.120815910365966,
+    33.396591141119565,
+    -5.945725391176461,
+    -6.843687120752253
+  ],
+  "rows": [
+    {
+      "policy": "Recent-only",
+      "hit_rate_mean": "0.985821",
+      "hit_rate_std": "0.003293",
+      "miss_rate_mean": "0.014179",
+      "miss_rate_std": "0.003293",
+      "offchip_reads_per_1k_tokens_mean": "389.568846",
+      "offchip_reads_per_1k_tokens_std": "90.473584",
+      "normalized_access_latency_mean": "1.099256",
+      "normalized_access_latency_std": "0.023051",
+      "evictions_mean": "903.100000",
+      "evictions_std": "65.050507"
+    },
+    {
+      "policy": "LRU",
+      "hit_rate_mean": "0.998702",
+      "hit_rate_std": "0.000176",
+      "miss_rate_mean": "0.001298",
+      "miss_rate_std": "0.000176",
+      "offchip_reads_per_1k_tokens_mean": "35.674548",
+      "offchip_reads_per_1k_tokens_std": "4.823751",
+      "normalized_access_latency_mean": "1.009089",
+      "normalized_access_latency_std": "0.001229",
+      "evictions_mean": "648.650000",
+      "evictions_std": "3.468277"
+    },
+    {
+      "policy": "H2O-like",
+      "hit_rate_mean": "0.984887",
+      "hit_rate_std": "0.001206",
+      "miss_rate_mean": "0.015113",
+      "miss_rate_std": "0.001206",
+      "offchip_reads_per_1k_tokens_mean": "415.229485",
+      "offchip_reads_per_1k_tokens_std": "33.136251",
+      "normalized_access_latency_mean": "1.105794",
+      "normalized_access_latency_std": "0.008443",
+      "evictions_mean": "921.550000",
+      "evictions_std": "23.824965"
+    },
+    {
+      "policy": "Learned",
+      "hit_rate_mean": "0.998975",
+      "hit_rate_std": "0.000185",
+      "miss_rate_mean": "0.001025",
+      "miss_rate_std": "0.000185",
+      "offchip_reads_per_1k_tokens_mean": "28.164117",
+      "offchip_reads_per_1k_tokens_std": "5.082733",
+      "normalized_access_latency_mean": "1.007176",
+      "normalized_access_latency_std": "0.001295",
+      "evictions_mean": "643.250000",
+      "evictions_std": "3.654485"
+    }
+  ]
+}
